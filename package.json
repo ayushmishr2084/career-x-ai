@@ -1,0 +1,33 @@
+{
+  "name": "careerx-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CareerX AI — Build Your Career with AI. Full-stack React, Node.js, and Supabase career assistance platform.",
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,blue \"node server/index.js\" \"vite\"",
+    "dev:web": "vite",
+    "dev:api": "node server/index.js",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "jspdf": "^3.0.1",
+    "lucide-react": "^0.487.0",
+    "pdfjs-dist": "^5.1.91",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.5.0",
+    "recharts": "^2.15.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "vite": "^6.2.6"
+  }
+}
